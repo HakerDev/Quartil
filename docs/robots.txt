@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hakerdev.github.io/Quartil/sitemap.xml
